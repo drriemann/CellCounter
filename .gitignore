@@ -1,0 +1,37 @@
+# --- VS Code / IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- macOS / Windows мусор ---
+.DS_Store
+Thumbs.db
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Виртуальное окружение ---
+.venv/
+venv/
+env/
+
+# --- Сгенерированные данные (восстанавливаются через scripts/train.py) ---
+data/generated/
+data/holdout/
+data/ui_generated/
+data/test_set/
+
+# --- Обученные модели (восстанавливаются через scripts/train.py) ---
+models/*.pt
+models/*.joblib
+
+# --- Автогенерируемые отчёты ---
+reports/
+
+# --- Архивы ---
+*.zip
